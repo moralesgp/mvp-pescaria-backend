@@ -128,11 +128,11 @@ python app.py
 
 No Windows, utilize `python` para criar o ambiente virtual e `.\.venv\Scripts\Activate.ps1` para ativá-lo via PowerShell.
 
-- API: http://127.0.0.1:5000
+- Endereço base da API: http://127.0.0.1:5000
+- Teste da API: http://127.0.0.1:5000/peixes
 - Swagger UI: http://127.0.0.1:5000/swagger
 
-Mantenha o backend em execução durante a utilização do frontend.
-
+Manter o backend em execução durante a utilização do frontend.
 
 ## Observações
 
