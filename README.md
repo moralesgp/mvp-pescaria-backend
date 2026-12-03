@@ -117,7 +117,9 @@ Também foram realizados testes integrados entre o frontend, a API REST e o banc
 
 ## Execução Local
 
-Com o Python 3.9 instalado, abra o terminal na pasta do backend e execute:
+Com o Python 3.9 instalado, abra o terminal na pasta do backend e execute os comandos conforme seu sistema operacional.
+
+### macOS
 
 ```bash
 python3 -m venv .venv
@@ -126,7 +128,16 @@ pip install -r requirements.txt
 python app.py
 ```
 
-No Windows, utilize `python` para criar o ambiente virtual e `.\.venv\Scripts\Activate.ps1` para ativá-lo via PowerShell.
+### Windows 
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python app.py
+```
+
+### Acesso à API
 
 - Endereço base da API: http://127.0.0.1:5000
 - Teste da API: http://127.0.0.1:5000/peixes
